@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Organiser le travail avec Fred : une proposition de projet construite par le dialogue, validée par l'équipe et rendue par une interface générique. Vision et MVP Weaver.">
+  <title>Fred — Partir du travail à accomplir</title>
+  <link rel="stylesheet" href="assets/research-2026.css">
+  <link rel="stylesheet" href="assets/work-organization.css">
+  <script src="assets/research-2026.js" defer></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<button id="prevzone" class="navbtn" aria-label="Diapositive précédente"></button>
+<button id="nextzone" class="navbtn" aria-label="Diapositive suivante"></button>
+
+<section class="slide cover active" aria-label="1. Fred, partir du travail à accomplir">
+  <p class="kicker">Exploration produit <span class="theme-detail">Weaver</span></p>
+  <h1>Fred<br>Partir du travail<br>à accomplir</h1>
+  <p class="sub">Une organisation de projet<br>construite avec l'utilisateur, par le dialogue</p>
+  <p class="context">L'ambition : une feuille de route partagée<br>qui donne un sens aux outils de l'IA.</p>
+  <p class="release"><time datetime="2026-12-07">7 décembre 2026</time></p>
+  <aside class="speaker-notes" hidden>
+    <h2>Ouvrir la discussion</h2>
+    <p>Nous avons beaucoup travaillé sur les capacités de Fred. La question de cette expérimentation est ce que l'utilisateur doit encore faire lui-même pour les transformer en une façon de travailler avec son équipe. L'hypothèse est qu'un assistant peut l'aider à construire cette organisation à partir de ses documents et de ses contraintes.</p>
+    <p>Présenter une exploration, sans revendication d'exclusivité ou de supériorité sur le marché. L'originalité que nous discutons est le point d'entrée produit. Les bénéfices d'usage restent à mesurer.</p>
+    <h3>Source</h3>
+    <p>Fred, apps/control-plane/README.md, « Business-process work organization (MVP) », vision produit et limites, branche feat/business-process, état local du 7 décembre 2026.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="2. Les outils laissent l'organisation à l'utilisateur">
+  <p class="kicker">Le problème utilisateur</p>
+  <h2>Les outils laissent l'organisation à l'utilisateur</h2>
+  <div class="problem-layout">
+    <div class="user-need">
+      <p class="label">Son objectif</p>
+      <blockquote>« Je dois préparer<br>une offre avec<br>mon équipe. »</blockquote>
+    </div>
+    <div class="assembly">
+      <p class="label">Les choix qu'il doit encore faire</p>
+      <div class="assembly-row"><h3>Agents et capacités</h3><p>Quel assistant ? Pour quelle tâche ?</p></div>
+      <div class="assembly-row"><h3>Ressources, pièces jointes, Wiki</h3><p>Où mettre quoi ? Que partager ?</p></div>
+      <div class="assembly-row"><h3>Prompts, skills et notes</h3><p>Comment transmettre notre façon de travailler ?</p></div>
+    </div>
+  </div>
+  <p class="punch">L'utilisateur doit encore garder le plan d'ensemble dans sa tête.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Le coût de l'assemblage</h2>
+    <p>Les briques sont utiles et restent disponibles pour un utilisateur formé. Mais les exposer ne répond pas à la question « comment mon équipe doit-elle travailler sur ce projet ? ». Un modèle plus puissant ou davantage d'outils ne définissent pas à eux seuls les attendus, les responsabilités et les décisions du métier.</p>
+    <p>Ce constat vient des essais et des questions de Dimi. Nous n'avons pas mené une étude utilisateurs permettant d'en chiffrer la fréquence ou le coût.</p>
+    <h3>Source</h3><p>Besoin exprimé dans les échanges de conception et entrée produit du README Control Plane, sections « Product intent » et parcours cible.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="3. Le travail métier devient le point d'entrée">
+  <p class="kicker">La proposition</p>
+  <h2>Le travail métier devient le point d'entrée</h2>
+  <div class="top-down" role="img" aria-label="L'objectif et les documents alimentent un dialogue. L'utilisateur corrige et valide une organisation. Celle-ci relie les outils existants de Fred au projet.">
+    <div class="intent"><strong>Objectif du projet + documents de processus</strong><span>« Aide-nous à préparer cette offre avec notre procédure. »</span></div>
+    <div class="connector" aria-hidden="true">↓</div>
+    <div class="agreement"><div><strong>Fred propose une organisation</strong><span>Étapes utiles, rôles, pièces attendues, questions</span></div><div class="human"><strong>L'équipe corrige et valide</strong><span>Sources, adaptations locales, choix à arbitrer</span></div></div>
+    <div class="connector" aria-hidden="true">↓</div>
+    <div class="foundation"><span>Agents</span><span>Ressources</span><span>Wiki</span><span>Notes et skills</span></div>
+  </div>
+  <p class="punch">Fred prend en charge une partie de l'organisation autour de ses outils.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Aider « d'en haut »</h2>
+    <p>Le point de départ est une intention métier. L'agent lit les documents, distingue les règles sourcées de ses propres propositions et construit une organisation explicite. L'utilisateur la corrige dans ses mots. Le format structuré reste un détail d'implémentation.</p>
+    <p>Les flèches représentent la construction de l'organisation, pas un moteur qui exécute automatiquement les étapes. Les notes et skills portent des consignes durables. Le MVP ne génère pas automatiquement les notes d'équipe. Il suppose aussi un projet et un assistant déjà disponibles.</p>
+    <h3>Sources</h3><p>README Control Plane, définition WorkspaceDefinition et parcours de confirmation. Capability business_process, instructions de lecture, validation et proposition Wiki.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="4. Dans Atlas, l'équipe corrige la proposition">
+  <p class="kicker">Exemple de dialogue <span class="theme-detail">Illustration, pas une transcription</span></p>
+  <h2>Dans Atlas, l'équipe corrige la proposition</h2>
+  <div class="conversation">
+    <div><p class="speaker">Bob</p><p>« Voici Chorus 2.0. Propose une organisation pour notre offre. »</p></div>
+    <div><p class="speaker assistant">Fred</p><p>« Voici les étapes, les pièces attendues et les pages partagées.<br>Ces points restent à confirmer. »</p></div>
+    <div><p class="speaker">Bob</p><p>« Ajoute une relecture financière avant notre revue d'offre. »<br><span class="muted">Adaptation locale à discuter avec l'équipe.</span></p></div>
+    <div class="confirmed"><p class="speaker">Confirmation</p><p>L'équipe valide la proposition dans le dialogue.<br><strong>Fred l'enregistre et prépare les dossiers et pages du projet.</strong></p></div>
+  </div>
+  <p class="note scenario-note">Chorus fournit le contenu métier. Fred garde le même format et la même interface.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Faire toucher du doigt le parcours</h2>
+    <p>Atlas utilise déjà une organisation issue d'un échange autour de Chorus. Le dialogue de cette slide est une illustration simplifiée, pas la preuve que chaque formulation a été exécutée telle quelle. La relecture financière est une proposition locale fictive, pas une obligation attribuée à Chorus.</p>
+    <p>Dans le MVP, valider signifie utiliser la carte de confirmation Wiki authentifiée dans la conversation. Une simple phrase « oui » ne remplace pas cette action. Un éditeur peut accepter la proposition. Ensuite, le lien du projet affiche l'organisation enregistrée.</p>
+    <p>Une validation de structure ne prouve pas une interprétation correcte du référentiel. Demander à l'équipe si elle saurait corriger la proposition et retrouver les règles sources.</p>
+    <h3>Sources</h3><p>Essai Atlas du 6 décembre 2026 et vérification de son organisation sauvegardée le 7 décembre. README Control Plane, « Try the current journey with your documents ». Aucun extrait du référentiel corporate n'est reproduit ici.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="5. Une organisation explicite, un rendu générique">
+  <p class="kicker">Le principe de conception</p>
+  <h2>Une organisation explicite, un rendu générique</h2>
+  <div class="model-rows">
+    <div><h3>Organisation convenue</h3><p>Étapes, rôles, pièces attendues et consignes.<br><span>Une définition structurée et versionnée dans le Wiki.</span></p></div>
+    <div><h3>Situation du projet</h3><p>Étape déclarée, responsabilités, questions et pièces.<br><span>Un état partagé qui persiste entre les conversations.</span></p></div>
+    <div><h3>Preuves et décisions</h3><p>Documents identifiés, versions, appréciations et décisions humaines.<br><span>Un document présent ne vaut pas approbation.</span></p></div>
+  </div>
+  <div class="responsibilities"><p><strong>L'agent</strong> propose et aide à analyser.</p><p><strong>Le code</strong> contrôle, sauvegarde et affiche.</p></div>
+  <p class="note">Aucune étape Chorus codée dans l'interface. Le même modèle vise aussi le delivery.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Pourquoi enregistrer autre chose qu'une réponse de chat ?</h2>
+    <p>Ce que l'équipe a convenu doit être lisible, partageable et corrigible dans le temps. L'interface rend la définition enregistrée et l'état courant. Elle ne contient pas une page codée spécialement pour Gate 2 ou une méthode fictive préremplie.</p>
+    <p>Techniquement : YAML x-fred-workspace dans une procédure Wiki, validation Rust, registre PostgreSQL dans le Control Plane et outils MCP pour l'agent. Les documents restent dans les mécanismes existants. Les droits restent ceux de Fred. Les décisions formelles proviennent d'une personne authentifiée.</p>
+    <p>Les « étapes » sont actuellement des contextes déclarés, potentiellement simultanés. Il n'y a pas de transitions automatiques ni de certification de conformité. Les exemples bid et delivery éprouvent un format commun, sans démontrer encore sa généralité à tous les métiers.</p>
+    <h3>Sources</h3><p>libs/fred-business-process/src/workspace.rs ; apps/control-plane/src/business_process/workspace.rs et workspace_store.rs ; WorkspaceRegister.tsx. Voir le README Control Plane pour les limites.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="6. La capability guide l'agent vers un contrat commun">
+  <p class="kicker">Comment ça marche <span class="theme-detail">La capability</span></p>
+  <h2>La capability guide l'agent vers un contrat commun</h2>
+  <div class="capability-layout">
+    <div class="capability-contract">
+      <p class="label">Ce que Fred fournit</p>
+      <h3>Des instructions précises</h3><p>Lire les documents, citer les sources,<br>signaler les incertitudes.</p>
+      <h3>Un schéma commun</h3><p>Les champs autorisés et leurs liens :<br>contextes, rôles, pièces, pages…</p>
+      <h3>Des outils de contrôle</h3><p>Vérifier la proposition avant<br>de la soumettre à l'utilisateur.</p>
+    </div>
+    <div class="tool-sequence">
+      <p class="label">Ce que l'agent fait avec ces outils</p>
+      <div><code>resolve_evidence</code><p>Retrouver les vraies sources et versions.</p></div>
+      <div><code>validate_workspace</code><p>Contrôler la structure, corriger les erreurs.</p></div>
+      <div><code>preview_workspace</code><p>Préparer l'aperçu à discuter avec l'équipe.</p></div>
+      <div class="tool-outcome"><strong>Proposer une procédure Wiki</strong><p>Avec le YAML et son explication lisible.</p></div>
+    </div>
+  </div>
+  <p class="punch">Le modèle produit la proposition métier dans un format que Fred connaît.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Une capability « tout compris »</h2>
+    <p>La capability business_process apporte actuellement des instructions au modèle via un middleware, un contrat WorkspaceDefinition et des outils MCP natifs. Elle s'appuie sur les capacités documentaires et les propositions Wiki existantes. Aucun processus Chorus n'est embarqué dans ces instructions.</p>
+    <p>L'agent construit un objet structuré, transmis en JSON aux outils. Il corrige les erreurs de validation puis produit une procédure Wiki dont l'en-tête YAML contient cette même définition sous x-fred-workspace. Dire « la capability génère un YAML » résume ce travail de l'agent guidé par la capability, et non une conversion déterministe du document.</p>
+    <p>resolve_evidence vérifie les identités et versions des sources accessibles. Cela ne prouve pas que le modèle a correctement lu le document. validate_workspace et preview_workspace ne certifient pas l'interprétation métier. Le code contrôle de nouveau la définition et les sources lors de l'adoption.</p>
+    <h3>Sources</h3><p>libs/capabilities/fred-capability-business-process/fred_capability_business_process/capability.py, _INSTRUCTIONS ; libs/fred-business-process/src/workspace.rs ; apps/control-plane/src/business_process/mcp.rs et workspace_store.rs.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="7. Le YAML décrit les données de l'organisation">
+  <p class="kicker">Comment ça marche <span class="theme-detail">Le format enregistré</span></p>
+  <h2>Le YAML décrit les données de l'organisation</h2>
+  <div class="yaml-layout">
+    <pre aria-label="Extrait partiel d'une procédure Wiki avec une page et une vue de décisions"><code><span class="yaml-key">type:</span> procedure
+<span class="yaml-key">x-fred-workspace:</span>
+  <span class="yaml-key">schema_version:</span> 1
+  <span class="yaml-key">id:</span> offre-atlas
+  <span class="yaml-key">version:</span> 1
+  <span class="yaml-key">workspace:</span>
+    <span class="yaml-key">pages:</span>
+      - <span class="yaml-key">id:</span> preparation
+        <span class="yaml-key">title:</span> <span class="yaml-business">Préparation de l'offre</span>
+        <span class="yaml-key">sections:</span>
+          - <span class="yaml-key">id:</span> decisions
+            <span class="yaml-key">title:</span> <span class="yaml-business">Décisions</span>
+            <span class="yaml-key">view:</span> <span class="yaml-view">decisions</span></code></pre>
+    <div class="yaml-reading">
+      <div><h3>Les clés viennent de Fred</h3><p>Un contrat stable, validé par le code.</p></div>
+      <div><h3>Le contenu vient du métier</h3><p>L'agent propose les titres et l'organisation à partir des documents et du dialogue.</p></div>
+      <div><h3>La vue existe déjà</h3><p><code>decisions</code> sélectionne le composant générique qui lit les décisions du projet.</p></div>
+    </div>
+  </div>
+  <p class="note">Extrait partiel : sources, contextes, rôles et autres champs requis omis pour la lecture.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Lire un exemple sans faire apprendre YAML à l'utilisateur</h2>
+    <p>Montrer la différence entre les clés du contrat, en vert, et le titre métier, en jaune. L'agent remplit une structure commune. L'utilisateur corrige la proposition en langage naturel, sans devoir manipuler ce YAML.</p>
+    <p>Cet extrait respecte les noms et la structure des champs actuels, mais il n'est pas une définition complète à soumettre à validate_workspace. Il omet notamment le titre de la définition, les sources et leurs versions, les contextes, les rôles, les champs du dossier, les catégories de documents, les consignes, les questions et les métadonnées d'origine du workspace.</p>
+    <p>schema_version décrit la version du format Fred. version décrit celle de la proposition métier. Une section contient soit text pour du texte initial, soit view pour une projection du registre. Les quatre vues autorisées sont case, evidence, decisions et questions. Aucun script métier ne s'exécute depuis le YAML.</p>
+    <h3>Sources</h3><p>libs/fred-business-process/src/workspace.rs : WorkspaceDefinition, WorkspaceOrganization, WorkspacePage, WorkspaceSection et WorkspaceView. Capability business_process : procédure Wiki avec type: procedure et x-fred-workspace.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="8. La confirmation transforme la proposition en projet partagé">
+  <p class="kicker">Comment ça marche <span class="theme-detail">Sauvegarde et affichage</span></p>
+  <h2>La confirmation rend l'organisation utilisable</h2>
+  <div class="save-stages">
+    <div><span class="stage-number">1</span><div><h3>La personne confirme dans le dialogue</h3><p>Fred applique les droits existants et publie la procédure Wiki.</p></div></div>
+    <div><span class="stage-number">2</span><div><h3>Le serveur enregistre et prépare le projet</h3><p>Définition et état dans PostgreSQL.<br>Dossiers Ressources et pages Wiki créés ou réutilisés.</p></div></div>
+    <div><span class="stage-number">3</span><div><h3>L'interface relit les données sauvegardées</h3><p>Le même composant affiche les titres, rôles, pièces et décisions.<br>Les vues du Wiki lisent le même registre.</p></div></div>
+  </div>
+  <p class="punch">La conversation peut se terminer. L'équipe retrouve l'organisation dans le projet.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Deux responsabilités techniques, un parcours utilisateur</h2>
+    <p>La confirmation est l'action humaine authentifiée du mécanisme Wiki, pas une approbation inventée par le modèle. Dans un projet, la publication et l'adoption s'effectuent dans la même transaction PostgreSQL. Un échec empêche de laisser une publication adoptée à moitié. Les contrôles de droits et de sources restent côté serveur.</p>
+    <p>Le Wiki conserve la procédure source versionnée. PostgreSQL conserve la définition adoptée, la référence précise de cette procédure, l'état du projet et les décisions. Il ne s'agit pas d'une base créée par projet ni d'un état stocké dans un prompt. Resources reste le lieu des documents, le Wiki celui des pages partagées. Les notes/skills portent des consignes, pas l'état courant.</p>
+    <p>L'interface ne demande pas au LLM de redessiner une page à chaque ouverture et n'exécute pas du YAML. Elle affiche les données typées renvoyées par le Control Plane. Les blocs Wiki fred-workspace utilisent les mêmes vues du registre. La réutilisation d'une page existante préserve son texte.</p>
+    <h3>Sources</h3><p>apps/control-plane/src/wiki/http.rs : finish_confirmation ; business_process/mod.rs : adopt_confirmed_proposal ; business_process/workspace_store.rs. Frontend : WorkspacePanel.tsx, WorkspaceRegister.tsx et WorkspaceProjection.tsx.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="9. Un autre métier réutilise le même code">
+  <p class="kicker">Comment ça marche <span class="theme-detail">La généricité</span></p>
+  <h2>Un autre métier réutilise le même code</h2>
+  <p class="sub">Les documents et le dialogue changent les données de la proposition</p>
+  <table class="generic-comparison">
+    <caption class="note">Valeurs illustratives à confirmer par les équipes</caption>
+    <thead><tr><th scope="col">Champ commun</th><th scope="col">Une équipe Bid</th><th scope="col">Une équipe Delivery</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Contextes de travail</th><td>Préparer la revue d'offre</td><td>Préparer la réception</td></tr>
+      <tr><th scope="row">Responsabilités</th><td>Bid Manager</td><td>Responsable des essais</td></tr>
+      <tr><th scope="row">Pièces attendues</th><td>Dossier d'offre</td><td>Exigences et rapports de test</td></tr>
+      <tr><th scope="row">Questions à résoudre</th><td>Quel périmètre proposer ?</td><td>Quelles exigences restent à vérifier ?</td></tr>
+    </tbody>
+  </table>
+  <p class="shared-contract">Même schéma YAML, mêmes contrôles, même registre et mêmes composants UI.</p>
+  <p class="note">Périmètre du MVP : organisation, suivi et décisions humaines. Les transitions automatiques restent hors périmètre.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Ce que « générique » signifie ici</h2>
+    <p>Il n'existe pas de branche if Chorus dans le moteur ni de composant Gate 2 dans l'interface. Les libellés, contextes, références et attendus proviennent de la définition proposée et validée. Pour un autre processus exprimable avec ces primitives, aucun développement Python ou Rust spécifique n'est nécessaire.</p>
+    <p>Fred est générique pour ce modèle d'organisation, pas pour toute logique métier imaginable. Une nouvelle intégration externe, un calcul spécialisé ou une transition exécutable peut nécessiter du code. L'exemple Delivery ne revendique pas un moteur de traçabilité exhaustive exigences-tests ou une certification de conformité déjà livrés.</p>
+    <p>Le deuxième métier doit nous aider à vérifier la suffisance du modèle. Si une notion manque, il faut examiner s'il s'agit d'une primitive réutilisable ou d'une demande spécifique qui appartient à une autre capability.</p>
+    <h3>Sources</h3><p>libs/fred-business-process/src/workspace.rs et workspace_evaluate.rs ; README Control Plane, contrat et limites actuelles. Les valeurs de la comparaison sont des exemples pédagogiques, pas des obligations tirées de Chorus.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="10. Le MVP permet de construire et reprendre">
+  <p class="kicker">État au 7 décembre 2026</p>
+  <h2>Le MVP permet de construire et reprendre</h2>
+  <div class="scope-columns">
+    <div><h3>Disponible dans la branche</h3><ul><li>Proposer et confirmer une organisation.</li><li>Créer ou réutiliser les dossiers et pages.</li><li>Retrouver le suivi partagé dans le projet.</li><li>Modifier, réinitialiser et recréer.</li></ul></div>
+    <div><h3>À éprouver ou compléter</h3><ul><li>La fidélité aux documents de processus.</li><li>L'aide sur la prochaine action utile.</li><li>Le classement et le diagnostic des pièces.</li><li>La fiabilité avec des modèles plus modestes.</li></ul></div>
+  </div>
+  <p class="punch">L'organisation persiste. L'utilité de l'accompagnement métier reste à établir.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Une expérimentation utilisable, avec une réception ouverte</h2>
+    <p>La branche feat/business-process offre un parcours dans l'UI. La modification passe par une proposition d'édition de la procédure source. Une confirmation conserve l'état du projet et les décisions historiques. La remise à zéro efface l'organisation, son suivi et ses décisions, tout en conservant documents, dossiers, Wiki et conversations. La recréation réutilise les contenus correspondants sans les écraser.</p>
+    <p>Les contrôles de contrat et les tests API/SQL protègent ce cycle de vie. Ils n'établissent ni la qualité métier du texte proposé ni la robustesse d'une longue collaboration avec un petit modèle. Un responsable doit disposer du rôle Éditeur pour modifier les contenus, conformément aux droits existants.</p>
+    <p>Le MVP ne classe pas automatiquement tous les fichiers, ne détecte pas exhaustivement les manques et ne fait pas évoluer seul l'étape du projet. Aucune promesse de gain de temps chiffré ou de disponibilité en production.</p>
+    <h3>Sources</h3><p>README Control Plane, « Current limits relative to the intended experience » ; migration 0067 et tests business_process_workspace ; vérifications locales du 7 décembre 2026.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="11. Notre test, peut-on travailler sans tout câbler ?">
+  <p class="kicker">Prochaine étape avec l'équipe</p>
+  <h2>Peut-on travailler sans tout câbler ?</h2>
+  <p class="sub">Partir d'un vrai processus, puis refaire l'exercice sur un autre métier</p>
+  <div class="trial">
+    <div class="trial-case"><p class="label">Premier terrain</p><h3>Chorus dans Atlas</h3><p>Construire l'organisation.<br>La corriger ensemble.<br>Reprendre après une modification.</p><p class="second-case">Puis un cas de delivery :<br>exigences et preuves de test.</p></div>
+    <div class="trial-questions"><p class="label">Ce que nous devons observer</p><p>Un collègue comprend-il où commencer ?</p><p>Peut-il corriger une règle sans développeur ?</p><p>Retrouve-t-il ce qui est convenu et ce qui manque ?</p><p>La proposition reste-t-elle fidèle à ses sources ?</p></div>
+  </div>
+  <p class="punch">Le critère de réussite : moins de travail d'organisation pour l'équipe.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Inviter à une évaluation concrète</h2>
+    <p>Proposer à Simon, Maxime et Dimi un essai à partir du même document, sans leur expliquer d'abord le schéma YAML. Noter les hésitations, les corrections nécessaires et les moments où un développeur doit intervenir. Choisir ensuite un cas de delivery assez différent pour mettre en défaut nos hypothèses.</p>
+    <p>Une pièce manquante, une décision humaine puis une modification de document constituent un scénario intéressant. Il faut observer ce que Fred aide effectivement à comprendre et ce qu'un humain doit encore déclarer. Ce scénario est un protocole d'essai proposé, pas une automatisation déjà disponible.</p>
+    <p>Conclure sur cette question ouverte : l'organisation enregistrée aide-t-elle vraiment un collègue à reprendre le travail, avec moins de configuration et moins d'explications orales ?</p>
+    <h3>Source</h3><p>Objectif produit et critères d'évaluation du README Control Plane. Le second métier et les questions de réception sont une proposition d'essai pour l'équipe.</p>
+  </aside>
+</section>
+
+<div id="navhint">← → Naviguer &nbsp; F Plein écran</div>
+<div id="counter" aria-live="polite">1 / 11</div>
+<button id="notes-toggle" aria-haspopup="dialog" aria-controls="notes">N Notes et sources</button>
+<dialog id="notes" aria-label="Notes orales et sources">
+  <button id="close-notes" autofocus>Fermer</button>
+  <div id="notes-content"></div>
+</dialog>
+</body>
+</html>

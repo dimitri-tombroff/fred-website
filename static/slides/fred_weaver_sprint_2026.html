@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fred's next phase: business value for thousands of users, security spaces in Weaver, and knowledge management in production. Public sprint review, 18 December 2026.">
+  <title>Fred Weaver — Built for real work</title>
+  <link rel="stylesheet" href="assets/research-2026.css">
+  <link rel="stylesheet" href="assets/weaver-sprint-2026.css">
+  <script src="assets/research-2026.js" defer></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<button id="prevzone" class="navbtn" aria-label="Previous slide"></button>
+<button id="nextzone" class="navbtn" aria-label="Next slide"></button>
+
+<section class="slide sprint-cover active" aria-label="1. Fred Weaver, built for real work">
+  <div class="cover-art"><img src="../images/weaver_vintage_optimized.webp" alt="A weaver bird beside its intricately woven nests"></div>
+  <div class="cover-copy">
+    <p class="eyebrow">Fred / Weaver</p>
+    <h1>Built for<br>real work.<br><span>Ready for<br>what comes next.</span></h1>
+    <p class="cover-sub">Business value. Shared knowledge.<br>A foundation for production.</p>
+  </div>
+  <p class="cover-date">Public sprint review <span><time datetime="2026-12-18">18 December 2026</time></span></p>
+  <aside class="speaker-notes" hidden>
+    <h2>Open with the ambition</h2>
+    <p class="oral-timing">20 seconds · Elapsed 0:20</p>
+    <p>Fred is entering a new phase. We already serve several thousand users across four active deployments. That gives us real responsibilities and a real setting in which to innovate. Today, Weaver brings the foundations and the business experience into the same conversation.</p>
+    <p>Our ambition is to tackle business processes and knowledge management in production. This is a direction supported by the platform investment, not a claim that every future use case is already delivered.</p>
+    <h3>Sources</h3><p>Sprint introduction brief, 18 December 2026. Illustration: existing Fred Weaver release artwork.</p>
+  </aside>
+</section>
+
+<section class="slide effort-slide" aria-label="2. Thousands of users, a shift towards business use">
+  <p class="eyebrow">2026 foundations / 2027 priorities</p>
+  <h2>Thousands of users. A shift towards business use.</h2>
+  <div class="deployment-line">
+    <div class="deployment-count"><strong>4</strong><span>active<br>deployments</span></div>
+    <div class="deployment-names"><span>C1</span><span>C2</span><span>C3</span><span class="external">External client<small>outside the Group</small></span></div>
+  </div>
+  <figure class="effort-shift" aria-label="Approximate share of effort. In 2026: two thirds technical foundation, one third business use. Direction for 2027: one third technical foundation, two thirds business use.">
+    <div class="effort-row effort-2026">
+      <div class="effort-year"><strong>2026</strong><span>Focus so far</span></div>
+      <div class="effort-bar"><div class="effort-foundation"><strong>≈ ⅔</strong><span>Technical foundation</span></div><div class="effort-business"><strong>≈ ⅓</strong><span>Business use</span></div></div>
+    </div>
+    <div class="effort-row effort-2027">
+      <div class="effort-year"><strong>2027</strong><span>Our direction</span></div>
+      <div class="effort-bar"><div class="effort-foundation"><strong>≈ ⅓</strong><span>Technical foundation</span></div><div class="effort-business"><strong>≈ ⅔</strong><span>Business use</span></div></div>
+    </div>
+    <figcaption>Approximate share of effort</figcaption>
+  </figure>
+  <div class="effort-detail">
+    <div><h3>Keep strengthening the foundation</h3><p>Security and scale, GPU ingestion workers,<br>MCP and reliable LLM streaming.</p></div>
+    <div><h3>Make more room for business value</h3><p>Simpler processes and guidance for users.<br>More agent capabilities, including Excel.</p></div>
+  </div>
+  <p class="takeaway">The foundation we built makes this shift possible.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Let actual use set the priorities</h2>
+    <p class="oral-timing">65 seconds · Elapsed 1:25</p>
+    <p>We end 2026 with four active deployments: C1, C2, C3 and one client outside the Group. Several thousand users are already in scope. This is why our next phase focuses on making Fred useful and straightforward in everyday business work.</p>
+    <p>In 2026, the balance was roughly the reverse: two thirds of our effort went into the technical foundation, and one third into business use. That investment is what makes the next phase possible. In 2027, we want to put roughly two thirds into business support and agent capabilities, while continuing to strengthen scalability, security and performance with the remaining third.</p>
+    <p>Read the bars as an approximate account of our 2026 focus and an intended direction for 2027, not measured allocations or budget commitments. The same colors and total bar width make the change in priorities visible. This does not imply a reduction in absolute technical investment.</p>
+    <p>On the technical side, we are working towards moving expensive Docling ingestion onto GPU workers. We continue to follow MCP and LLM streaming protocols. Over the past two months, we have worked extensively with the LLM API teams to identify and resolve limitations in tool calling and streaming. Reliable integration is part of the product work.</p>
+    <h3>Sources</h3><p>Deployment scope, user scale, priorities and integration work: sprint introduction brief, 18 December 2026. No active-user rate, concurrency figure or throughput measurement is implied.</p>
+  </aside>
+</section>
+
+<section class="slide" aria-label="3. Security spaces give us a foundation to build on">
+  <p class="eyebrow">Weaver / The main milestone</p>
+  <h2>Security spaces give us a foundation to build on.</h2>
+  <p class="sub">Who can access what, and in which context?</p>
+  <div class="security-model">
+    <div class="spaces" aria-label="Five security contexts, shown without implying a containment hierarchy">
+      <div><span class="space-symbol" aria-hidden="true">O</span><h3>Organization</h3></div>
+      <div><span class="space-symbol" aria-hidden="true">P</span><h3>Project</h3></div>
+      <div><span class="space-symbol" aria-hidden="true">T</span><h3>Team</h3></div>
+      <div><span class="space-symbol" aria-hidden="true">S</span><h3>Personal space</h3></div>
+      <div><span class="space-symbol" aria-hidden="true">C</span><h3>Conversation</h3></div>
+    </div>
+    <div class="shared-model"><span>One explicit security model</span><span>Access rules in the right context</span></div>
+    <div class="control-plane"><div><span class="foundation-label">Control plane</span><strong>Rust</strong></div><p>A carefully designed SQL schema<br>for spaces and their relationships</p></div>
+  </div>
+  <p class="takeaway">Build new business uses on a shared security foundation.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Explain why multi-tenancy matters beyond isolation</h2>
+    <p class="oral-timing">55 seconds · Elapsed 2:20</p>
+    <p>The main milestone we will demonstrate today is multi-tenancy. Behind that term is substantial work on the spaces in which people and agents operate, their relationships and their access rules.</p>
+    <p>We have invested in an explicit model, implemented in the Rust control plane and backed by a carefully designed SQL schema. The objective is to build new uses on the same foundation, without reinventing their security each time.</p>
+    <p>These five contexts are shown side by side deliberately. This is a conceptual view, not a containment tree or a complete authorization diagram. The foundation does not make every future security challenge disappear. It puts Fred in a strong position to address them consistently.</p>
+    <h3>Source</h3><p>Weaver security model and control-plane positioning supplied in the sprint introduction brief, 18 December 2026.</p>
+  </aside>
+</section>
+
+<section class="slide knowledge-slide" aria-label="4. Take knowledge management into production">
+  <p class="eyebrow">2027 / The ambition this foundation enables</p>
+  <h2>Take knowledge management into production.</h2>
+  <p class="sub">Work with Thales colleagues on how people and agents build shared knowledge.</p>
+  <div class="knowledge-flow" aria-label="Illustrative 2027 journey: an agent creates an Excel workbook, a person validates and publishes it in the Wiki, and a colleague reuses it with another agent">
+    <div class="knowledge-step">
+      <div class="artifact workbook" aria-hidden="true"><span>Excel</span><div class="sheet-grid"></div></div>
+      <h3>An agent creates</h3><p>A workbook that answers<br>a business question.</p>
+    </div>
+    <div class="flow-connector" aria-hidden="true"></div>
+    <div class="knowledge-step">
+      <div class="artifact wiki" aria-hidden="true"><span>Wiki</span><b>A shared reference</b><i></i><i></i></div>
+      <h3>A person publishes</h3><p>Reviews the result and makes<br>it part of the shared knowledge.</p>
+    </div>
+    <div class="flow-connector" aria-hidden="true"></div>
+    <div class="knowledge-step">
+      <div class="artifact reuse" aria-hidden="true"><span>Another colleague</span><div><b>Person</b><span>+</span><b>Agent</b></div></div>
+      <h3>A team builds on it</h3><p>Reuses the knowledge<br>with another agent.</p>
+    </div>
+  </div>
+  <div class="knowledge-questions"><p>Where did it come from?</p><p>Who can reuse it?</p><p>What context can agents share?</p></div>
+  <div class="already"><span>Already taking shape in Weaver</span><p>The Wiki is becoming a place for LLM-assisted work, business processes and OKRs.</p></div>
+  <aside class="speaker-notes" hidden>
+    <h2>Open the larger knowledge challenge</h2>
+    <p class="oral-timing">65 seconds · Elapsed 3:25</p>
+    <p>The subjects are now in front of us. Who produces data? Where does it go? How does an agent's output become something another person can trust and reuse? When one agent calls another, which context can it share, and under whose authority?</p>
+    <p>The Excel-to-Wiki journey is an illustrative 2027 direction, not a claim that the complete workflow is available today. The Wiki has already gained a broader role in Weaver, including LLM-assisted work, business processes and OKRs. We want to take that further with colleagues across Thales, on real work in production.</p>
+    <p>Interoperable context is one part of this broader topic. Provenance, human validation, ownership, permissions and the lifecycle of knowledge matter too. The security foundation creates room to tackle these challenges. It does not by itself solve them.</p>
+    <h3>Sources</h3><p>Product direction and Wiki evolution: sprint introduction brief, 18 December 2026. Related perspective: <a href="https://interoperable-context.org/fr/letter">Interoperable Context letter</a>, 7 December 2026. The letter supports portability and user control, including boundaries on what should be shared. It does not define Fred's full knowledge-management ambition or imply an affiliation.</p>
+  </aside>
+</section>
+
+<section class="slide demo-slide" aria-label="5. Let's see Weaver at work">
+  <p class="eyebrow">Today's demonstrations</p>
+  <h2>Let’s see Weaver at work.</h2>
+  <div class="demo-layout">
+    <div class="demo-first"><span class="demo-number">01</span><h3>Multi-tenancy</h3><p>Security spaces.<br>People, agents and access.</p><span class="handoff">We start here</span></div>
+    <div class="demo-list">
+      <div><span>02</span><div><h3>Business processes</h3><p>Guide people through their work.</p></div></div>
+      <div><span>03</span><div><h3>Traceability &amp; support</h3><p>Inspect and understand LLM responses.</p></div></div>
+      <div><span>04</span><div><h3>Model management</h3><p>Manage the models available in Fred.</p></div></div>
+      <div><span>05</span><div><h3>The integrated tutorial</h3><p>Help users find their way.</p></div></div>
+    </div>
+  </div>
+  <p class="takeaway">The foundation is here. Let’s build on it, in production.</p>
+  <aside class="speaker-notes" hidden>
+    <h2>Hand over to the team</h2>
+    <p class="oral-timing">25 seconds · Elapsed 3:50</p>
+    <p>These are the foundations and the uses we want to bring together. The demonstrations will make them concrete: multi-tenancy first, then business processes, traceability and support, model management, and the integrated tutorial.</p>
+    <p>Let me hand over to the team, starting with the security spaces in Weaver.</p>
+    <h3>Source</h3><p>Demo topics supplied for the public sprint review, 18 December 2026. No presenter names or individual release commitments are assumed.</p>
+  </aside>
+</section>
+
+<div id="navhint">← → Navigate &nbsp; F Full screen</div>
+<div id="counter" aria-live="polite">1 / 5</div>
+<button id="notes-toggle" aria-haspopup="dialog" aria-controls="notes">N Speaker notes</button>
+<dialog id="notes" aria-label="Speaker notes and sources"><button id="close-notes" autofocus>Close</button><div id="notes-content"></div></dialog>
+</body>
+</html>
