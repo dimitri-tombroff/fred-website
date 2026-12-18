@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Fred's next phase: business value for thousands of users, security spaces in Weaver, and knowledge management in production. Public sprint review, 18 December 2026.">
-  <title>Fred Weaver — Built for real work</title>
+  <meta name="description" content="Fred's next phase: business value for thousands of users, security spaces in Fred v5, and knowledge management in production. Public sprint review, 18 December 2026.">
+  <title>Fred v5 — Built for real work</title>
   <link rel="stylesheet" href="assets/research-2026.css">
   <link rel="stylesheet" href="assets/weaver-sprint-2026.css">
   <script src="assets/research-2026.js" defer></script>
@@ -14,20 +14,22 @@
 <button id="prevzone" class="navbtn" aria-label="Previous slide"></button>
 <button id="nextzone" class="navbtn" aria-label="Next slide"></button>
 
-<section class="slide sprint-cover active" aria-label="1. Fred Weaver, built for real work">
+<section class="slide sprint-cover active" aria-label="1. Fred v5, built for real work">
   <div class="cover-art"><img src="../images/weaver_vintage_optimized.webp" alt="A weaver bird beside its intricately woven nests"></div>
   <div class="cover-copy">
-    <p class="eyebrow">Fred / Weaver</p>
+    <p class="eyebrow">Fred v5</p>
     <h1>Built for<br>real work.<br><span>Ready for<br>what comes next.</span></h1>
     <p class="cover-sub">Business value. Shared knowledge.<br>A foundation for production.</p>
+    <p class="version-context">From Fred v3 (Swift) to Fred v5<br><span>One version across components and SDKs.</span></p>
   </div>
   <p class="cover-date">Public sprint review <span><time datetime="2026-12-18">18 December 2026</time></span></p>
   <aside class="speaker-notes" hidden>
     <h2>Open with the ambition</h2>
     <p class="oral-timing">20 seconds · Elapsed 0:20</p>
-    <p>Fred is entering a new phase. We already serve several thousand users across four active deployments. That gives us real responsibilities and a real setting in which to innovate. Today, Weaver brings the foundations and the business experience into the same conversation.</p>
+    <p>Fred is entering a new phase. We already serve several thousand users across four active deployments. That gives us real responsibilities and a real setting in which to innovate. Today, Fred v5 brings the foundations and the business experience into the same conversation.</p>
+    <p>The current release is Fred v3, codenamed Swift. We deliberately move to Fred v5 to align versioning across all components and SDKs. Weaver is the symbolic codename of Fred v5, not a separate product. Use Fred v5 as the primary name throughout the presentation.</p>
     <p>Our ambition is to tackle business processes and knowledge management in production. This is a direction supported by the platform investment, not a claim that every future use case is already delivered.</p>
-    <h3>Sources</h3><p>Sprint introduction brief, 18 December 2026. Illustration: existing Fred Weaver release artwork.</p>
+    <h3>Sources</h3><p>Sprint introduction brief, 18 December 2026. Illustration: existing weaver-bird artwork for Fred v5.</p>
   </aside>
 </section>
 
@@ -65,9 +67,9 @@
   </aside>
 </section>
 
-<section class="slide" aria-label="3. Security spaces give us a foundation to build on">
-  <p class="eyebrow">Weaver / The main milestone</p>
-  <h2>Security spaces give us a foundation to build on.</h2>
+<section class="slide" aria-label="3. The control plane is Fred's backbone">
+  <p class="eyebrow">Fred v5 / The main milestone</p>
+  <h2>The control plane is Fred’s backbone.</h2>
   <p class="sub">Who can access what, and in which context?</p>
   <div class="security-model">
     <div class="spaces" aria-label="Five security contexts, shown without implying a containment hierarchy">
@@ -77,55 +79,61 @@
       <div><span class="space-symbol" aria-hidden="true">S</span><h3>Personal space</h3></div>
       <div><span class="space-symbol" aria-hidden="true">C</span><h3>Conversation</h3></div>
     </div>
-    <div class="shared-model"><span>One explicit security model</span><span>Access rules in the right context</span></div>
-    <div class="control-plane"><div><span class="foundation-label">Control plane</span><strong>Rust</strong></div><p>A carefully designed SQL schema<br>for spaces and their relationships</p></div>
+    <div class="shared-model"><span>Control plane</span><span>One explicit security model</span></div>
+    <div class="control-plane">
+      <div><h3>Rust</h3><p>Strong types.<br>Memory safety.</p></div>
+      <div><h3>SQL</h3><p>Explicit relationships between<br>spaces and resources.</p></div>
+    </div>
   </div>
-  <p class="takeaway">Build new business uses on a shared security foundation.</p>
+  <div class="catalogue-horizon"><span>2027</span><p>The backbone for a governed data catalogue.</p></div>
   <aside class="speaker-notes" hidden>
     <h2>Explain why multi-tenancy matters beyond isolation</h2>
     <p class="oral-timing">55 seconds · Elapsed 2:20</p>
     <p>The main milestone we will demonstrate today is multi-tenancy. Behind that term is substantial work on the spaces in which people and agents operate, their relationships and their access rules.</p>
     <p>We have invested in an explicit model, implemented in the Rust control plane and backed by a carefully designed SQL schema. The objective is to build new uses on the same foundation, without reinventing their security each time.</p>
+    <p>Rust matters here: strong types and compile-time checks help make the core contracts explicit, and safe Rust provides memory-safety guarantees. These language properties do not prove that our authorization rules are correct. That remains an application-design and validation responsibility.</p>
+    <p>This component also gives us a foundation for a governed data catalogue: which resources exist, which spaces they belong to, and how they can be accessed. The catalogue is a 2027 direction, not a claim that the complete capability is already delivered.</p>
     <p>These five contexts are shown side by side deliberately. This is a conceptual view, not a containment tree or a complete authorization diagram. The foundation does not make every future security challenge disappear. It puts Fred in a strong position to address them consistently.</p>
-    <h3>Source</h3><p>Weaver security model and control-plane positioning supplied in the sprint introduction brief, 18 December 2026.</p>
+    <h3>Source</h3><p>Fred v5 security model and control-plane positioning supplied in the sprint introduction brief, 18 December 2026.</p>
   </aside>
 </section>
 
-<section class="slide knowledge-slide" aria-label="4. Take knowledge management into production">
-  <p class="eyebrow">2027 / The ambition this foundation enables</p>
-  <h2>Take knowledge management into production.</h2>
-  <p class="sub">Work with Thales colleagues on how people and agents build shared knowledge.</p>
-  <div class="knowledge-flow" aria-label="Illustrative 2027 journey: an agent creates an Excel workbook, a person validates and publishes it in the Wiki, and a colleague reuses it with another agent">
-    <div class="knowledge-step">
-      <div class="artifact workbook" aria-hidden="true"><span>Excel</span><div class="sheet-grid"></div></div>
-      <h3>An agent creates</h3><p>A workbook that answers<br>a business question.</p>
-    </div>
-    <div class="flow-connector" aria-hidden="true"></div>
-    <div class="knowledge-step">
-      <div class="artifact wiki" aria-hidden="true"><span>Wiki</span><b>A shared reference</b><i></i><i></i></div>
-      <h3>A person publishes</h3><p>Reviews the result and makes<br>it part of the shared knowledge.</p>
-    </div>
-    <div class="flow-connector" aria-hidden="true"></div>
-    <div class="knowledge-step">
-      <div class="artifact reuse" aria-hidden="true"><span>Another colleague</span><div><b>Person</b><span>+</span><b>Agent</b></div></div>
-      <h3>A team builds on it</h3><p>Reuses the knowledge<br>with another agent.</p>
+<section class="slide catalogue-slide" aria-label="4. To answer this question, where should the agent look?">
+  <p class="eyebrow">2027 / Knowledge management in production</p>
+  <h2>To answer this question, where should the agent look?</h2>
+  <div class="catalogue-map" aria-label="Conceptual 2027 view: an agent uses catalogue information about relevant sources, authorized data and access methods to choose among attachments, Wiki, RAG, SQL and connected knowledge bases.">
+    <div class="agent-question"><span>Your question</span><p>“What do we know<br>about this project?”</p><div class="agent-node">Agent</div></div>
+    <div class="map-link" aria-hidden="true"></div>
+    <div class="catalogue-core"><h3>Data catalogue</h3><p class="catalogue-caption">Built on the control plane</p><dl>
+      <div><dt>Where?</dt><dd>Relevant sources</dd></div>
+      <div><dt>What?</dt><dd>Available, authorized data</dd></div>
+      <div><dt>How?</dt><dd>Access methods</dd></div>
+    </dl></div>
+    <div class="map-link" aria-hidden="true"></div>
+    <div class="catalogue-sources">
+      <div><strong>Attachments</strong><span>Read files</span></div>
+      <div><strong>Wiki</strong><span>Read shared knowledge</span></div>
+      <div><strong>Indexed documents</strong><span>Search with RAG</span></div>
+      <div><strong>SQL data</strong><span>Query structured data</span></div>
+      <div><strong>Connected knowledge bases</strong><span>Use connectors</span></div>
     </div>
   </div>
-  <div class="knowledge-questions"><p>Where did it come from?</p><p>Who can reuse it?</p><p>What context can agents share?</p></div>
-  <div class="already"><span>Already taking shape in Weaver</span><p>The Wiki is becoming a place for LLM-assisted work, business processes and OKRs.</p></div>
+  <p class="catalogue-principle">The catalogue describes the resources. The agent plans the search.</p>
+  <div class="already"><span>A shared challenge with Thales teams</span><p>Find the right knowledge, preserve its origin and control its reuse.</p></div>
   <aside class="speaker-notes" hidden>
     <h2>Open the larger knowledge challenge</h2>
     <p class="oral-timing">65 seconds · Elapsed 3:25</p>
     <p>The subjects are now in front of us. Who produces data? Where does it go? How does an agent's output become something another person can trust and reuse? When one agent calls another, which context can it share, and under whose authority?</p>
-    <p>The Excel-to-Wiki journey is an illustrative 2027 direction, not a claim that the complete workflow is available today. The Wiki has already gained a broader role in Weaver, including LLM-assisted work, business processes and OKRs. We want to take that further with colleagues across Thales, on real work in production.</p>
+    <p>To answer a question, an agent may have attachments, Wiki pages, documents indexed for RAG, data extracted into SQL, and connectors to other knowledge bases. A catalogue describes those resources, their context and their access methods. It informs the agent's retrieval strategy, without by itself guaranteeing relevance. Access controls still apply when resources are read or queried. This diagram is conceptual, not a mandatory network path through the control plane.</p>
+    <p>For example, an agent creates an Excel workbook, a person validates and publishes it in the Wiki, and another colleague reuses it with an agent. This is an illustrative 2027 direction, not a claim that the complete workflow is available today. The Wiki has already gained a broader role in Fred v5, including LLM-assisted work, business processes and OKRs. We want to take that further with colleagues across Thales, on real work in production.</p>
     <p>Interoperable context is one part of this broader topic. Provenance, human validation, ownership, permissions and the lifecycle of knowledge matter too. The security foundation creates room to tackle these challenges. It does not by itself solve them.</p>
     <h3>Sources</h3><p>Product direction and Wiki evolution: sprint introduction brief, 18 December 2026. Related perspective: <a href="https://interoperable-context.org/fr/letter">Interoperable Context letter</a>, 7 December 2026. The letter supports portability and user control, including boundaries on what should be shared. It does not define Fred's full knowledge-management ambition or imply an affiliation.</p>
   </aside>
 </section>
 
-<section class="slide demo-slide" aria-label="5. Let's see Weaver at work">
+<section class="slide demo-slide" aria-label="5. Let's see Fred v5 at work">
   <p class="eyebrow">Today's demonstrations</p>
-  <h2>Let’s see Weaver at work.</h2>
+  <h2>Let’s see Fred v5 at work.</h2>
   <div class="demo-layout">
     <div class="demo-first"><span class="demo-number">01</span><h3>Multi-tenancy</h3><p>Security spaces.<br>People, agents and access.</p><span class="handoff">We start here</span></div>
     <div class="demo-list">
@@ -135,12 +143,13 @@
       <div><span>05</span><div><h3>The integrated tutorial</h3><p>Help users find their way.</p></div></div>
     </div>
   </div>
-  <p class="takeaway">The foundation is here. Let’s build on it, in production.</p>
+  <div class="rags-finale"><span class="rags-number">06</span><div><h3>Rags <span>A business application built on Fred</span></h3><p>Fred SDKs: custom UIs and agents, with controlled deployment on Kubernetes.</p></div></div>
   <aside class="speaker-notes" hidden>
     <h2>Hand over to the team</h2>
     <p class="oral-timing">25 seconds · Elapsed 3:50</p>
-    <p>These are the foundations and the uses we want to bring together. The demonstrations will make them concrete: multi-tenancy first, then business processes, traceability and support, model management, and the integrated tutorial.</p>
-    <p>Let me hand over to the team, starting with the security spaces in Weaver.</p>
+    <p>These are the foundations and the uses we want to bring together. The demonstrations will make them concrete: multi-tenancy first, then business processes, traceability and support, model management, and the integrated tutorial. We will finish with a brief look at Rags.</p>
+    <p>Rags makes the bridge to business applications built on Fred. Our SDKs allow teams to integrate custom interfaces and agents into applications, with controlled deployment on Kubernetes. This is also an integration ambition: give teams a foundation on which to deliver their own business applications. The demonstration illustrates that direction without claiming that every SDK or deployment configuration guarantees security.</p>
+    <p>Let me hand over to the team, starting with the security spaces in Fred v5.</p>
     <h3>Source</h3><p>Demo topics supplied for the public sprint review, 18 December 2026. No presenter names or individual release commitments are assumed.</p>
   </aside>
 </section>
